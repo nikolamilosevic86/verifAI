@@ -244,6 +244,44 @@ Currently, two institutions are the main drivers of this project, namely Bayer A
 We welcome contribution to this project by anyone interested in participating. This is an open source project under AGPL license. In order to prevent any legal issues, before sending the first pull request, we ask potential contributors to sign [Individual Contributor Agreement](https://github.com/nikolamilosevic86/verif.ai/blob/main/Legal/Individual%20Contributor%20Agreement%20Verifai_fillable.pdf) and send to us via email (verif.ai.project@gmail.com).
 
 ## Papers and Citations
+### Main Publication
+
+If you use VerifAI in your research, please cite our main publication.
+
+**[VerifAI: A Verifiable Open-Source Search Engine for Biomedical Question Answering](https://doi.org/10.1109/ACCESS.2026.3676985)**
+
+Miloš Košprdić, Adela Ljajić, Bojana Bašaragin, Darija Medvecki,
+Lorenzo Cassano, and Nikola Milošević.
+
+*IEEE Access*, Vol. 14, pp. 45129–45147, 2026.
+
+[📄 Full-text PDF](./VerifAI.pdf) |
+[DOI](https://doi.org/10.1109/ACCESS.2026.3676985) |
+[arXiv](https://arxiv.org/abs/2604.08549)
+
+<details>
+<summary>📋 BibTeX citation</summary>
+
+```bibtex
+@article{kosprdic2026verifai,
+  author = {Košprdić, Miloš and Ljajić, Adela and
+            Bašaragin, Bojana and Medvecki, Darija and
+            Cassano, Lorenzo and Milošević, Nikola},
+  title = {{VerifAI}: A Verifiable Open-Source Search Engine
+           for Biomedical Question Answering},
+  journal = {IEEE Access},
+  volume = {14},
+  pages = {45129--45147},
+  year = {2026},
+  doi = {10.1109/ACCESS.2026.3676985}
+}
+```
+
+</details>
+
+© 2026 The Authors. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+### Related Publications
 
 * [Adela Ljajić, Miloš Košprdić, Bojana Bašaragin, Darija Medvecki, Lorenzo Cassano, Nikola Milošević, “Scientific QA System with Verifiable Answers”, The 6th International Open Search Symposium 2024](https://arxiv.org/pdf/2407.11485)
 * [Košprdić, M., Ljajić, A., Bašaragin, B., Medvecki, D., & Milošević, N. "Verif. ai: Towards an Open-Source Scientific Generative Question-Answering System with Referenced and Verifiable Answers." The Sixteenth International Conference on Evolving Internet INTERNET 2024 (2024).](https://arxiv.org/pdf/2402.18589.pdf)
