@@ -12,6 +12,10 @@ VerifAI is a Generative Search/Productivity engine with Verifiable answers. Plea
 
 No more searches, just verifiably accurate answers.
 
+📢 **VerifAI is published in IEEE Access (2026).**
+
+[📄 Read the paper](./VerifAI.pdf) · [Cite VerifAI](#papers-and-citations)
+
 ## Table of Contents
 
 - [Project Description](#project-description)
